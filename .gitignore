@@ -1,0 +1,44 @@
+# Entorno virtual
+venv/
+ENV/
+env/
+.venv/
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.egg-info/
+*.egg
+*.log
+
+# Configuración de IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de pruebas
+.coverage
+.pytest_cache/
+.cache/
+
+# Archivos de dependencias
+Pipfile.lock
+poetry.lock
+
+# Compilados / binarios
+dist/
+build/
+*.spec
+
+# Archivos de entorno
+.env
+*.env
